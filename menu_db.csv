@@ -1,0 +1,11 @@
+name,quantity,calories,protein,carbs,fats,type,meal_time,category,price,stock
+Puttu & Kadala,1 Kutti,400,18,75,5,gain,Breakfast,Veg,80,20
+Appam & Egg Roast,3 Appam,450,16,60,15,gain,Breakfast,Non-Veg,100,15
+Oatmeal & Honey,1 Bowl,250,8,45,4,loss,Breakfast,Veg,120,29
+Kerala Fish Curry,Full Meal,550,30,80,10,gain,Lunch,Non-Veg,160,10
+Chicken Mandi,Quarter Pc,300,40,2,15,loss,Lunch,Non-Veg,180,12
+Chicken Biryani,1 Plate,900,45,110,35,gain,Lunch,Non-Veg,250,25
+Kattan Chaya,1 Cup,5,0,1,0,loss,Snack,Veg,15,100
+Shawarma Roll,1 Roll,600,30,50,25,gain,Snack,Non-Veg,140,50
+Grilled Fish,200g,300,40,0,12,loss,Dinner,Non-Veg,320,8
+Parotta & Chicken,2 Pcs,700,35,80,30,gain,Dinner,Non-Veg,180,20
